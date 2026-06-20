@@ -551,3 +551,16 @@ footer{
     .nav-inner{ padding:12px 16px; }
     h1{ font-size:clamp(32px, 9vw, 40px); }
 }
+@media (max-width:600px){
+    .cta-row{
+        flex-direction:row;
+        flex-wrap:wrap;
+        gap:10px;
+    }
+
+    .cta-row .btn{
+        padding:10px 14px;
+        font-size:12px;
+        width:auto;
+    }
+}
