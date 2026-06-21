@@ -14,97 +14,87 @@
 
   <body>
     <header>
-      <div class="nav-inner">
-        <div class="logo">
-          <span class="dot"></span> RAJ.UPADHYAY
-          <span style="color: var(--text-faint)">/ DEV</span>
+      <div class="pill-nav-wrap">
+        <div class="pill-nav">
+          <button class="pill-mode" id="themeToggle" type="button" aria-label="Toggle light and dark theme" aria-pressed="false">
+            <svg id="iconSun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+            <svg id="iconMoon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none;"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79Z"/></svg>
+          </button>
+          <a href="#mhero">Home</a>
+          <a href="#experience">Experience</a>
+          <a href="#projects">Projects</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+          <button class="pill-hamburger" id="hamburgerToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          </button>
         </div>
-        <nav>
-          <ul>
-            <li><a href="#about">About</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#experience">Experience</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#contact">Contact</a></li>
-          </ul>
+        <nav class="mobile-dropdown" id="mobileMenu">
+          <a href="#mhero">Home</a>
+          <a href="#experience">Experience</a>
+          <a href="#projects">Projects</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
         </nav>
-        <a
-          href="Raj_Upadhyay_Resume.pdf"
-          target="_blank"
-          class="btn btn-ghost nav-resume-btn"
-        >
-          View Resume
-        </a>
-
-        <button
-          class="nav-toggle"
-          id="navToggle"
-          aria-expanded="false"
-          aria-controls="mobileNav"
-          aria-label="Toggle navigation menu"
-        >
-          <span></span>
-        </button>
-      </div>
-      <div class="mobile-nav" id="mobileNav">
-        <a href="#about">About</a>
-        <a href="#projects">Projects</a>
-        <a href="#experience">Experience</a>
-        <a href="#skills">Skills</a>
-        <a href="#contact">Contact</a>
-        <a href="Raj_Upadhyay_Resume.pdf" download>↓ Download Resume</a>
       </div>
     </header>
 
     <main>
-      <!-- HERO -->
-      <section class="hero" style="border-top: none; padding-top: 96px">
-        <div class="wrap hero-grid">
-          <div>
-            <div class="eyebrow">Status: Open to opportunities</div>
-            <h1>
-              Building systems that <span>listen, process,</span> and respond in
-              real time.
-            </h1>
-            <p class="lede">
-              I'm Raj Upadhyay, a Computer Science graduate from Nagpur who
-              builds backend systems and IoT pipelines — from sensor to server
-              to dashboard. Comfortable across Java, Spring Boot, and the
-              protocols that keep devices talking.
-            </p>
-            <div class="cta-row">
-              <a href="#projects" class="btn btn-primary">View Projects →</a>
-              <a href="Raj_Upadhyay_Resume.pdf" download class="btn btn-ghost"
-                >↓ Download Resume</a
-              >
-              <a href="mailto:rajupadhyay7083@gmail.com" class="btn btn-ghost"
-                >Get in touch</a
-              >
-            </div>
+      <!-- MONOCHROME HERO -->
+      <section class="mhero" id="mhero">
+        <div class="mhero-body">
+          <div class="mhero-field section-field" aria-hidden="true">
+            <!-- hexagon, top-left -->
+            <svg class="float-shape spin-slow-cw" width="140" height="140" style="top:6%; left:1%;" viewBox="0 0 140 140" opacity="0.5">
+              <polygon points="70,8 130,45 130,95 70,132 10,95 10,45" fill="none" stroke="var(--mono-line-bright)" stroke-width="1.2"/>
+            </svg>
+            <!-- circle, mid-right -->
+            <svg class="float-shape drift-b" width="100" height="100" style="top:16%; left:50%;" viewBox="0 0 100 100" opacity="0.5">
+              <circle cx="50" cy="50" r="42" fill="none" stroke="var(--mono-line-bright)" stroke-width="1.2"/>
+            </svg>
+            <!-- diamond, lower-mid -->
+            <svg class="float-shape spin-med-ccw" width="90" height="90" style="bottom:6%; left:34%;" viewBox="0 0 90 90" opacity="0.5">
+              <polygon points="45,6 84,45 45,84 6,45" fill="none" stroke="var(--mono-line-bright)" stroke-width="1.2"/>
+            </svg>
+            <!-- triangle, lower-left -->
+            <svg class="float-shape spin-slow-cw" width="90" height="90" style="bottom:0%; left:16%;" viewBox="0 0 90 90" opacity="0.45">
+              <polygon points="45,8 82,80 8,80" fill="none" stroke="var(--mono-line-bright)" stroke-width="1.2"/>
+            </svg>
+            <!-- small square, far left edge -->
+            <svg class="float-shape drift-a" width="46" height="46" style="top:30%; left:-2%;" viewBox="0 0 46 46" opacity="0.55">
+              <rect x="6" y="6" width="34" height="34" fill="none" stroke="var(--mono-gray)" stroke-width="1.3"/>
+            </svg>
+            <!-- small filled dot, right edge -->
+            <svg class="float-shape twinkle" width="20" height="20" style="top:52%; right:4%;" viewBox="0 0 20 20" opacity="0.7">
+              <circle cx="10" cy="10" r="7" fill="var(--mono-gray)"/>
+            </svg>
+            <!-- small filled diamond, right edge lower -->
+            <svg class="float-shape spin-med-cw" width="34" height="34" style="bottom:16%; right:1%;" viewBox="0 0 34 34" opacity="0.7">
+              <polygon points="17,3 31,17 17,31 3,17" fill="var(--mono-gray-dim)"/>
+            </svg>
           </div>
 
-          <div class="scope">
-            <div class="scope-header">
-              <span>CH.01 — MQTT.SIGNAL</span>
-              <span class="live">● LIVE</span>
+          <div class="wrap mhero-grid">
+            <div>
+              <div class="mhero-eyebrow">Software Developer · India</div>
+              <h1 class="mhero-name">Raj<br />Upadhyay</h1>
+              <div class="mhero-role">Software Developer</div>
+              <p class="mhero-desc">
+                Building backend systems and IoT pipelines — from sensor to
+                server to dashboard — and bridging physical hardware with
+                software people can actually use.
+              </p>
+              <div class="mhero-cta">
+                <a href="Raj_Upadhyay_Resume.pdf" download class="mbtn mbtn-solid">Resume</a>
+              </div>
             </div>
-            <div class="scope-body">
-              <svg viewBox="0 0 320 110" xmlns="http://www.w3.org/2000/svg">
-                <polyline
-                  id="waveline"
-                  points="0,55 20,55 30,20 40,90 50,55 70,55 80,35 90,75 100,55 320,55"
-                  fill="none"
-                  stroke="#4FD1C5"
-                  stroke-width="1.6"
-                  stroke-linejoin="round"
-                  stroke-linecap="round"
-                />
-              </svg>
-            </div>
-            <div class="scope-readout">
-              <div>UPTIME<b>99.2%</b></div>
-              <div>DEVICES<b>ESP32</b></div>
-              <div>PROTO<b>MQTT</b></div>
+
+            <div class="portrait-wrap">
+              <div class="portrait-frame">
+                <img src="raj-portrait.jpeg" alt="Raj Upadhyay at his desk" class="portrait-photo" />
+                <div class="portrait-fade"></div>
+                <div class="portrait-sheen"></div>
+              </div>
             </div>
           </div>
         </div>
@@ -112,6 +102,17 @@
 
       <!-- ABOUT -->
       <section id="about">
+        <div class="section-field" aria-hidden="true">
+          <svg class="float-shape spin-slow-ccw" width="100" height="100" style="top:8%; right:4%;" viewBox="0 0 100 100" opacity="0.45">
+            <polygon points="50,6 94,50 50,94 6,50" fill="none" stroke="var(--mono-line-bright)" stroke-width="1.2"/>
+          </svg>
+          <svg class="float-shape twinkle" width="16" height="16" style="bottom:18%; left:6%;" viewBox="0 0 16 16" opacity="0.7">
+            <circle cx="8" cy="8" r="6" fill="var(--mono-gray)"/>
+          </svg>
+          <svg class="float-shape drift-a" width="70" height="70" style="bottom:6%; right:14%;" viewBox="0 0 70 70" opacity="0.45">
+            <polygon points="35,6 64,52 6,52" fill="none" stroke="var(--mono-line-bright)" stroke-width="1.2"/>
+          </svg>
+        </div>
         <div class="wrap">
           <div class="sec-head">
             <span class="sec-tag">01</span>
@@ -154,6 +155,17 @@
 
       <!-- PROJECTS -->
       <section id="projects">
+        <div class="section-field" aria-hidden="true">
+          <svg class="float-shape drift-b" width="90" height="90" style="top:4%; left:3%;" viewBox="0 0 90 90" opacity="0.45">
+            <polygon points="45,6 84,28 84,62 45,84 6,62 6,28" fill="none" stroke="var(--mono-line-bright)" stroke-width="1.2"/>
+          </svg>
+          <svg class="float-shape spin-med-cw" width="60" height="60" style="top:38%; right:3%;" viewBox="0 0 60 60" opacity="0.45">
+            <circle cx="30" cy="30" r="25" fill="none" stroke="var(--mono-line-bright)" stroke-width="1.2"/>
+          </svg>
+          <svg class="float-shape twinkle" width="14" height="14" style="bottom:10%; left:42%;" viewBox="0 0 14 14" opacity="0.7">
+            <circle cx="7" cy="7" r="5.5" fill="var(--mono-gray)"/>
+          </svg>
+        </div>
         <div class="wrap">
           <div class="sec-head">
             <span class="sec-tag">02</span>
@@ -161,7 +173,7 @@
             <div class="rule"></div>
           </div>
 
-          <div class="project">
+          <div class="project" data-project>
             <div class="project-top">
               <div>
                 <h3>IoT-Based Real-Time Crowd Density Monitoring System</h3>
@@ -169,38 +181,44 @@
               </div>
             </div>
             <div class="project-body">
-              <ul>
-                <li>
-                  Developed a real-time crowd monitoring system using ESP32-CAM
-                  and computer vision.
-                </li>
-                <li>
-                  Built a Spring Boot backend with REST APIs to process
-                  real-time sensor data.
-                </li>
-                <li>
-                  Integrated PostgreSQL using Spring Data JPA for data storage
-                  and management.
-                </li>
-                <li>
-                  Implemented the MQTT protocol for real-time device-to-server
-                  communication.
-                </li>
-                <li>
-                  Designed a dashboard with automated crowd threshold alerts.
-                </li>
-              </ul>
               <div class="stack">
                 <span class="chip">ESP32-CAM</span>
                 <span class="chip">Spring Boot</span>
                 <span class="chip">REST API</span>
-                <span class="chip">MQTT</span>
-                <span class="chip">PostgreSQL</span>
-                <span class="chip">Computer Vision</span>
+                <span class="chip chip-extra">MQTT</span>
+                <span class="chip chip-extra">PostgreSQL</span>
+                <span class="chip chip-extra">Computer Vision</span>
+                <span class="chip-more">+3 more</span>
+              </div>
+              <div class="project-desc">
+                <ul>
+                  <li>
+                    Developed a real-time crowd monitoring system using ESP32-CAM
+                    and computer vision.
+                  </li>
+                  <li>
+                    Built a Spring Boot backend with REST APIs to process
+                    real-time sensor data.
+                  </li>
+                  <li>
+                    Integrated PostgreSQL using Spring Data JPA for data storage
+                    and management.
+                  </li>
+                  <li>
+                    Implemented the MQTT protocol for real-time device-to-server
+                    communication.
+                  </li>
+                  <li>
+                    Designed a dashboard with automated crowd threshold alerts.
+                  </li>
+                </ul>
               </div>
             </div>
+            <div class="project-chevron" data-toggle aria-label="Toggle project details">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+            </div>
           </div>
-          <div class="project">
+          <div class="project" data-project>
             <div class="project-top">
               <div>
                 <h3>Smart Email Assistant</h3>
@@ -208,35 +226,38 @@
               </div>
             </div>
             <div class="project-body">
-              <ul>
-                <li>
-                  Built an AI-powered email assistant to generate professional
-                  email responses.
-                </li>
-                <li>
-                  Developed a Spring Boot backend for handling email generation
-                  requests.
-                </li>
-                <li>
-                  Integrated Google's Gemini API for AI-based content
-                  generation.
-                </li>
-                <li>
-                  Created a React frontend with a user-friendly interface for
-                  composing emails.
-                </li>
-                <li>
-                  Developed a Chrome extension to integrate email generation
-                  directly into Gmail.
-                </li>
-              </ul>
               <div class="stack">
                 <span class="chip">Java</span>
                 <span class="chip">Spring Boot</span>
                 <span class="chip">React</span>
-                <span class="chip">Gemini API</span>
-                <span class="chip">Chrome Extension</span>
-                <span class="chip">REST API</span>
+                <span class="chip chip-extra">Gemini API</span>
+                <span class="chip chip-extra">Chrome Extension</span>
+                <span class="chip chip-extra">REST API</span>
+                <span class="chip-more">+3 more</span>
+              </div>
+              <div class="project-desc">
+                <ul>
+                  <li>
+                    Built an AI-powered email assistant to generate professional
+                    email responses.
+                  </li>
+                  <li>
+                    Developed a Spring Boot backend for handling email generation
+                    requests.
+                  </li>
+                  <li>
+                    Integrated Google's Gemini API for AI-based content
+                    generation.
+                  </li>
+                  <li>
+                    Created a React frontend with a user-friendly interface for
+                    composing emails.
+                  </li>
+                  <li>
+                    Developed a Chrome extension to integrate email generation
+                    directly into Gmail.
+                  </li>
+                </ul>
               </div>
               <div class="project-links">
                 <a
@@ -253,9 +274,12 @@
                 >
               </div>
             </div>
+            <div class="project-chevron" data-toggle aria-label="Toggle project details">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+            </div>
           </div>
 
-          <div class="project">
+          <div class="project" data-project>
             <div class="project-top">
               <div>
                 <h3>Pastebin Lite</h3>
@@ -265,34 +289,37 @@
               </div>
             </div>
             <div class="project-body">
-              <ul>
-                <li>
-                  Developed a Pastebin-style web application for creating and
-                  sharing text snippets.
-                </li>
-                <li>
-                  Implemented unique shareable links with configurable
-                  expiration times.
-                </li>
-                <li>
-                  Added view limits and automatic deletion using Redis-based
-                  storage.
-                </li>
-                <li>
-                  Built RESTful APIs and integrated server-side rendering using
-                  Next.js.
-                </li>
-                <li>
-                  Deployed the application on Vercel with cloud-based data
-                  persistence.
-                </li>
-              </ul>
               <div class="stack">
                 <span class="chip">Next.js</span>
                 <span class="chip">JavaScript</span>
                 <span class="chip">Redis</span>
-                <span class="chip">Vercel</span>
-                <span class="chip">REST API</span>
+                <span class="chip chip-extra">Vercel</span>
+                <span class="chip chip-extra">REST API</span>
+                <span class="chip-more">+2 more</span>
+              </div>
+              <div class="project-desc">
+                <ul>
+                  <li>
+                    Developed a Pastebin-style web application for creating and
+                    sharing text snippets.
+                  </li>
+                  <li>
+                    Implemented unique shareable links with configurable
+                    expiration times.
+                  </li>
+                  <li>
+                    Added view limits and automatic deletion using Redis-based
+                    storage.
+                  </li>
+                  <li>
+                    Built RESTful APIs and integrated server-side rendering using
+                    Next.js.
+                  </li>
+                  <li>
+                    Deployed the application on Vercel with cloud-based data
+                    persistence.
+                  </li>
+                </ul>
               </div>
 
               <div class="project-links">
@@ -310,9 +337,12 @@
                 >
               </div>
             </div>
+            <div class="project-chevron" data-toggle aria-label="Toggle project details">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+            </div>
           </div>
 
-          <div class="project">
+          <div class="project" data-project>
             <div class="project-top">
               <div>
                 <h3>Console-Based Email Management System</h3>
@@ -320,28 +350,33 @@
               </div>
             </div>
             <div class="project-body">
-              <ul>
-                <li>
-                  Developed a console-based email system with secure
-                  authentication and login validation.
-                </li>
-                <li>
-                  Designed a MySQL database schema for user and email data.
-                </li>
-                <li>
-                  Implemented CRUD operations for Inbox, Sent, Draft, and Trash
-                  modules.
-                </li>
-                <li>Applied OOP principles for modular, maintainable code.</li>
-                <li>
-                  Ensured data integrity through input validation and exception
-                  handling.
-                </li>
-              </ul>
               <div class="stack">
                 <span class="chip">Java</span>
                 <span class="chip">MySQL</span>
               </div>
+              <div class="project-desc">
+                <ul>
+                  <li>
+                    Developed a console-based email system with secure
+                    authentication and login validation.
+                  </li>
+                  <li>
+                    Designed a MySQL database schema for user and email data.
+                  </li>
+                  <li>
+                    Implemented CRUD operations for Inbox, Sent, Draft, and Trash
+                    modules.
+                  </li>
+                  <li>Applied OOP principles for modular, maintainable code.</li>
+                  <li>
+                    Ensured data integrity through input validation and exception
+                    handling.
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <div class="project-chevron" data-toggle aria-label="Toggle project details">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
             </div>
           </div>
         </div>
@@ -349,6 +384,14 @@
 
       <!-- EXPERIENCE -->
       <section id="experience">
+        <div class="section-field" aria-hidden="true">
+          <svg class="float-shape spin-slow-cw" width="110" height="110" style="top:6%; right:6%;" viewBox="0 0 110 110" opacity="0.45">
+            <polygon points="55,8 102,55 55,102 8,55" fill="none" stroke="var(--mono-line-bright)" stroke-width="1.2"/>
+          </svg>
+          <svg class="float-shape drift-a" width="80" height="50" style="bottom:8%; left:4%;" viewBox="0 0 80 50" opacity="0.45">
+            <rect x="10" y="10" width="60" height="30" fill="none" stroke="var(--mono-line-bright)" stroke-width="1.2"/>
+          </svg>
+        </div>
         <div class="wrap">
           <div class="sec-head">
             <span class="sec-tag">03</span>
@@ -382,12 +425,29 @@
 
       <!-- SKILLS -->
       <section id="skills">
+        <div class="section-field" aria-hidden="true">
+          <svg class="float-shape spin-med-ccw" width="60" height="60" style="top:8%; left:5%;" viewBox="0 0 60 60" opacity="0.45">
+            <rect x="8" y="8" width="44" height="44" fill="none" stroke="var(--mono-line-bright)" stroke-width="1.2" transform="rotate(15 30 30)"/>
+          </svg>
+          <svg class="float-shape spin-slow-ccw" width="85" height="85" style="bottom:5%; right:5%;" viewBox="0 0 85 85" opacity="0.45">
+            <polygon points="42,6 79,42 42,79 5,42" fill="none" stroke="var(--mono-line-bright)" stroke-width="1.2"/>
+          </svg>
+          <svg class="float-shape twinkle" width="14" height="14" style="top:48%; right:36%;" viewBox="0 0 14 14" opacity="0.65">
+            <circle cx="7" cy="7" r="5.5" fill="var(--mono-gray)"/>
+          </svg>
+        </div>
         <div class="wrap">
           <div class="sec-head">
             <span class="sec-tag">04</span>
             <h2>Skills</h2>
             <div class="rule"></div>
           </div>
+
+          <div class="dice-stage-wrap">
+            <canvas id="skillsDiceCanvas" aria-hidden="true"></canvas>
+            <div class="dice-stage-noscript">Loading skills…</div>
+          </div>
+
           <div class="skills-grid">
             <div class="skill-block">
               <h4>Languages</h4>
@@ -433,6 +493,14 @@
 
       <!-- EDUCATION -->
       <section id="education">
+        <div class="section-field" aria-hidden="true">
+          <svg class="float-shape drift-b" width="70" height="70" style="top:10%; right:8%;" viewBox="0 0 70 70" opacity="0.45">
+            <polygon points="35,6 64,52 6,52" fill="none" stroke="var(--mono-line-bright)" stroke-width="1.2"/>
+          </svg>
+          <svg class="float-shape twinkle" width="14" height="14" style="bottom:14%; left:8%;" viewBox="0 0 14 14" opacity="0.7">
+            <circle cx="7" cy="7" r="5.5" fill="var(--mono-gray)"/>
+          </svg>
+        </div>
         <div class="wrap">
           <div class="sec-head">
             <span class="sec-tag">05</span>
@@ -465,6 +533,14 @@
 
       <!-- CERTS + LEADERSHIP -->
       <section id="more">
+        <div class="section-field" aria-hidden="true">
+          <svg class="float-shape spin-slow-cw" width="95" height="95" style="top:4%; left:6%;" viewBox="0 0 95 95" opacity="0.42">
+            <polygon points="47,8 87,30 87,65 47,87 7,65 7,30" fill="none" stroke="var(--mono-line-bright)" stroke-width="1.2"/>
+          </svg>
+          <svg class="float-shape twinkle" width="16" height="16" style="bottom:10%; right:10%;" viewBox="0 0 16 16" opacity="0.7">
+            <circle cx="8" cy="8" r="6" fill="var(--mono-gray)"/>
+          </svg>
+        </div>
         <div class="wrap two-col">
           <div class="list-card">
             <h3>Certificates</h3>
@@ -498,6 +574,17 @@
 
       <!-- CONTACT -->
       <section id="contact">
+        <div class="section-field" aria-hidden="true">
+          <svg class="float-shape drift-a" width="100" height="100" style="top:6%; left:4%;" viewBox="0 0 100 100" opacity="0.45">
+            <circle cx="50" cy="50" r="42" fill="none" stroke="var(--mono-line-bright)" stroke-width="1.2"/>
+          </svg>
+          <svg class="float-shape spin-med-ccw" width="65" height="65" style="bottom:8%; right:6%;" viewBox="0 0 65 65" opacity="0.45">
+            <polygon points="32,5 60,50 4,50" fill="none" stroke="var(--mono-line-bright)" stroke-width="1.2"/>
+          </svg>
+          <svg class="float-shape twinkle" width="14" height="14" style="top:38%; right:30%;" viewBox="0 0 14 14" opacity="0.65">
+            <circle cx="7" cy="7" r="5.5" fill="var(--mono-gray)"/>
+          </svg>
+        </div>
         <div class="wrap contact">
           <div class="eyebrow">Channel open</div>
           <h2>
@@ -582,6 +669,9 @@
       </div>
     </footer>
 
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/cannon.js/0.6.2/cannon.min.js"></script>
     <script src="script.js"></script>
   </body>
 </html>
